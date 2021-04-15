@@ -32,20 +32,6 @@
     <th>Content Curation</th>
     <th>Bulk Scheduling</th>
     <th>Cost of 5 users</th>
-  </tr>
-</thead>
-<table>
-<thead>
-  <tr>
-    <th>App </th>
-    <th>Scheduling</th>
-    <th>Analytics</th>
-    <th>Moderation</th>
-    <th>Collaboration</th>
-    <th>Whitelabel</th>
-    <th>Content Curation</th>
-    <th>Bulk Scheduling</th>
-    <th>Cost of 5 users</th>
     <th>Free Version Available</th>
   </tr>
 </thead>
@@ -195,4 +181,5 @@
     <td>$79.99/m</td>
     <td>&#10060;</td>
   </tr>
+</tbody>
 </table>
