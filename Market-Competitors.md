@@ -19,3 +19,153 @@
 <p> Combin's goal is to provide efficient Instagram marketing solutions. It doesn't have any mobile version. It only has a desktop version. The application has to be running in the background to post  on Instagram. It doesn't support any other platform and medias.</p>
 <h3> Buffer </h3>
 <p>Buffer is another social media management tool. It allows you to manage multiple accounts with pricing. Buffer let's us use facebook, twitter, Instagram and Linkedin to connect and schedule post. It uploads everything required to some cloud and then post when it's required to. Buffer has an analytic section as well which gives the user some insights about the posts. </p>
+
+<table>
+<thead>
+  <tr>
+    <th>App </th>
+    <th>Scheduling</th>
+    <th>Analytics</th>
+    <th>Moderation</th>
+    <th>Collaboration</th>
+    <th>Whitelabel</th>
+    <th>Content Curation</th>
+    <th>Bulk Scheduling</th>
+    <th>Cost of 5 users</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>SocialPilot</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>$50/m</td>
+  </tr>
+  <tr>
+    <td>HootSuite</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10060;</td>
+    <td>$599/m</td>
+  </tr>
+  <tr>
+    <td>Buffer</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10060;</td>
+    <td>&#10003;</td>
+    <td>&#10060;</td>
+    <td>&#10060;</td>
+    <td>&#10060;</td>
+    <td>$99/m</td>
+  </tr>
+  <tr>
+    <td>Sendible</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>$199/m</td>
+  </tr>
+  <tr>
+    <td>AgoraPulse</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10060;</td>
+    <td>&#10060;</td>
+    <td>&#10060;</td>
+    <td>$199/m</td>
+  </tr>
+  <tr>
+    <td>Sprout Social</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>$149/m</td>
+  </tr>
+  <tr>
+    <td>CoSchedule</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10060;</td>
+    <td>&#10003;</td>
+    <td>&#10060;</td>
+    <td>&#10060;</td>
+    <td>&#10060;</td>
+    <td>$400/m</td>
+  </tr>
+  <tr>
+    <td>Zoho Social</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10060;</td>
+    <td>&#10003;</td>
+    <td>$200/m</td>
+  </tr>
+  <tr>
+    <td>eClicher</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10060;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>$219/m</td>
+  </tr>
+  <tr>
+    <td>MavSocial</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10060;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>$199/m</td>
+  </tr>
+  <tr>
+    <td>MeetEger</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10060;</td>
+    <td>&#10060;</td>
+    <td>&#10060;</td>
+    <td>&#10060;</td>
+    <td>&#10003;</td>
+    <td>$49/m</td>
+  </tr>
+  <tr>
+    <td>SmartQueue</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>&#10060;</td>
+    <td>&#10060;</td>
+    <td>&#10060;</td>
+    <td>&#10003;</td>
+    <td>&#10003;</td>
+    <td>$79.99/m</td>
+  </tr>
+</tbody>
+</table>
