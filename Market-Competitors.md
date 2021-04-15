@@ -34,6 +34,24 @@
     <th>Cost of 5 users</th>
   </tr>
 </thead>
+<table>
+<thead>
+  <tr>
+    <th>App </th>
+    <th>Scheduling</th>
+    <th>Analytics</th>
+    <th>Moderation</th>
+    <th>Collaboration</th>
+    <th>Whitelabel</th>
+    <th>Content Curation</th>
+    <th>Bulk Scheduling</th>
+    <th>Cost of 5 users</th>
+    <th>Free Version Available</th>
+  </tr>
+</thead>
+
+
+<table>
 <tbody>
   <tr>
     <td>SocialPilot</td>
@@ -45,6 +63,8 @@
     <td>&#10003;</td>
     <td>&#10003;</td>
     <td>$50/m</td>
+    <td>&#10060;</td>
+    
   </tr>
   <tr>
     <td>HootSuite</td>
@@ -56,6 +76,7 @@
     <td>&#10003;</td>
     <td>&#10060;</td>
     <td>$599/m</td>
+    <td>&#10003;</td>
   </tr>
   <tr>
     <td>Buffer</td>
@@ -67,6 +88,7 @@
     <td>&#10060;</td>
     <td>&#10060;</td>
     <td>$99/m</td>
+    <td>&#10003;</td>
   </tr>
   <tr>
     <td>Sendible</td>
@@ -78,6 +100,7 @@
     <td>&#10003;</td>
     <td>&#10003;</td>
     <td>$199/m</td>
+    <td>&#10060;</td>
   </tr>
   <tr>
     <td>AgoraPulse</td>
@@ -89,6 +112,7 @@
     <td>&#10060;</td>
     <td>&#10060;</td>
     <td>$199/m</td>
+    <td>&#10060;</td>
   </tr>
   <tr>
     <td>Sprout Social</td>
@@ -100,6 +124,7 @@
     <td>&#10003;</td>
     <td>&#10003;</td>
     <td>$149/m</td>
+    <td>&#10060;</td>
   </tr>
   <tr>
     <td>CoSchedule</td>
@@ -111,6 +136,7 @@
     <td>&#10060;</td>
     <td>&#10060;</td>
     <td>$400/m</td>
+    <td>&#10060;</td>
   </tr>
   <tr>
     <td>Zoho Social</td>
@@ -122,6 +148,7 @@
     <td>&#10060;</td>
     <td>&#10003;</td>
     <td>$200/m</td>
+    <td>&#10060;</td>
   </tr>
   <tr>
     <td>eClicher</td>
@@ -133,6 +160,7 @@
     <td>&#10003;</td>
     <td>&#10003;</td>
     <td>$219/m</td>
+    <td>&#10060;</td>
   </tr>
   <tr>
     <td>MavSocial</td>
@@ -144,6 +172,7 @@
     <td>&#10003;</td>
     <td>&#10003;</td>
     <td>$199/m</td>
+    <td>&#10060;</td>
   </tr>
   <tr>
     <td>MeetEger</td>
@@ -155,6 +184,7 @@
     <td>&#10060;</td>
     <td>&#10003;</td>
     <td>$49/m</td>
+    <td>&#10060;</td>
   </tr>
   <tr>
     <td>SmartQueue</td>
@@ -166,6 +196,7 @@
     <td>&#10003;</td>
     <td>&#10003;</td>
     <td>$79.99/m</td>
+    <td>&#10060;</td>
   </tr>
 </tbody>
 </table>
