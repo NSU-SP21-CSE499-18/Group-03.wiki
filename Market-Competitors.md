@@ -49,9 +49,6 @@
     <th>Free Version Available</th>
   </tr>
 </thead>
-
-
-<table>
 <tbody>
   <tr>
     <td>SocialPilot</td>
@@ -198,5 +195,4 @@
     <td>$79.99/m</td>
     <td>&#10060;</td>
   </tr>
-</tbody>
 </table>
