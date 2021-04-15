@@ -20,6 +20,7 @@
 <h3> Buffer </h3>
 <p>Buffer is another social media management tool. It allows you to manage multiple accounts with pricing. Buffer let's us use facebook, twitter, Instagram and Linkedin to connect and schedule post. It uploads everything required to some cloud and then post when it's required to. Buffer has an analytic section as well which gives the user some insights about the posts. </p>
 
+<h3> Different Scheduler app feature chart </h3>
 <table>
 <thead>
   <tr>
