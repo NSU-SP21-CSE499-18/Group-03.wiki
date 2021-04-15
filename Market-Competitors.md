@@ -12,6 +12,7 @@
 <li> MavSocial </li>
 <li> MeetEger </li>
 <li> SmartQueue </li>
+<li> Facebook Business suite </li>
 
 <h3> Facebook Business suite:</h3>
 <p>Facebook business suite is the official application tool that helps to organize your facebook page and Instagram page. It has a web version and an ios and android version as well. The feature that it holds are:</p>
