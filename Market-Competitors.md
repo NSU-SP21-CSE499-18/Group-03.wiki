@@ -1,8 +1,18 @@
 <h2> Competitors </h2>
 <p>The potential market competitors against our project that we have noticed of are: </p>
-<li> Facebook Business Suite </li>
-<li> Combin Free Instagram Scheduler </li>
+<li> SocialPilot </li>
+<li> HootSuite </li>
 <li> Buffer </li>
+<li> Sendible </li>
+<li> AgoraPulse </li>
+<li> Sprout Social </li>
+<li> CoSchedule </li>
+<li> Zoho Social</li>
+<li> eClicher </li>
+<li> MavSocial </li>
+<li> MeetEger </li>
+<li> SmartQueue </li>
+
 <h3> Facebook Business suite:</h3>
 <p>Facebook business suite is the official application tool that helps to organize your facebook page and Instagram page. It has a web version and an ios and android version as well. The feature that it holds are:</p>
 <li>View your business at a glance</li>
