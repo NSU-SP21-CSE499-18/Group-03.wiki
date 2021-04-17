@@ -1,3 +1,8 @@
+# 1. **[Fee or Free: When Should Firms Charge for Online Content?](https://lbsresearch.london.edu/id/eprint/495/1/LambrechtA_Fee_or_Free_2016.pdf)**  
+This research paper basically focused on how free and paid versions of online products can be distributed. It is not good to raise a customer base only based on paid content. Most of the time firms lose customer base by charging for access to content. From this research paper we found that those firms are most successful who provide both free and paid content. In periods of high demand firms should provide more free service than paid service. That helps to raise the customer base. 
+
+
+
 <table>
 <thead>
   <tr>
