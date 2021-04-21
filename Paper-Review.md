@@ -34,6 +34,21 @@ In 2005 only 5% American people used social media but now 72% us adults using so
 From them 64% people use Facebook. 61% man use Facebook and 77% women use Facebook. Here we can see that women use Facebook than man. From them 70% people use Facebook daily. 
 
 
+# 4. **[The Top 15 Tools for Managing Social Media Accounts
+](https://www.searchenginejournal.com/social-media/top-tools/#close)**
+
+
+This article mainly based on different social media tools which helps to schedule post or manage social media. 
+
+It’s discussed about 10+ social media tools like Buffer, hot suite, post planner, meetedger, Foursixty, TweetReach etc. 
+
+MeetEdger is a app where a topic can be generated and post on social media. 
+
+There are 2 type of social tool they are
+* Social Media Poster 
+* Social Media Tracker
+
+Sprout Social is a application which is both social media poster and social media tracker.Hootsuite app can schedule post with 35 different social media. Social Banker app show real time Facebook, twitter, instagram and more. TweetRach is basically twitter based analytics. This article discussed about more app. 
 
 
 
