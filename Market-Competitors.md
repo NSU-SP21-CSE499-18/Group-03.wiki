@@ -33,7 +33,15 @@
 <p>Buffer is another social media management tool. It allows you to manage multiple accounts with pricing. Buffer let's us use facebook, twitter, Instagram and Linkedin to connect and schedule post. It uploads everything required to some cloud and then post when it's required to. Buffer has an analytic section as well which gives the user some insights about the posts. </p>
 <h3>Hootsuite </h3>
 <p> Hootsuite is another useful application for managing social media network channels. Often referred to as a social media management system or tool, it enables you to view multiple streams at once and monitor what customers  are  saying.  You can post updates, read responses, schedule messages, view  statistics,  and  much more. Many international brands—including Coca-Cola  and  Sony  Music—utilize this timesaving approach to social media marketing. With Hootsuite, you can post updates, review responses, and connect with your customer base on over thirty-five popular social networks, including Twitter, Facebook (includes Profiles, Events, Groups, and Fan Pages), LinkedIn (includes Profiles, Pages, and Groups), Google+, Foursquare, WordPress blogs and several other platforms via third party apps.</p>
+<h3>SocialPilot </h3>
+<p>SocialPilot is a social media scheduling and marketing platform developed specifically for agencies and social media professionals. Used by over 40,000 agencies and social media teams, SocialPilot is designed to help users enhance the efficiency of their online marketing strategies and efforts, and save time and money. Moderately priced and appropriately integrated, SocialPilot is meant to be accessible for businesses of all scales and industries. In fact, there is a free starter package for 3 connected profiles you could use to examine the features, and confirm SocialPilot is a smart choice for your business.</p>
+<h3>Sendible</h3>
+<p>The Sendible platform brings all your social networks together into a centralised hub and is the easiest way to execute a winning social media strategy for multiple brands at scale. Positioned as a productivity tool for agencies, you can be certain that your team will save hours of time!
 
+With powerful social media engagement, monitoring, publishing, lead generation and reporting features, Sendible gives you all the tools to delight your clients every step of the way. 
+
+Sendible's social media automation features help to simplify the process of driving interactions, growing a following and starting conversations on social media. The unified Priority Inbox is loved by brands and agencies alike, who are saving hours each day by consolidating the most important conversations from multiple sources into a single stream. With gorgeous social media reports that are designed to impress, you can deliver both meaningful and impressive-looking insights showcasing your progress on social media.
+</p>
 <h3> Different Scheduler app feature chart </h3>
 <table>
 <thead>
