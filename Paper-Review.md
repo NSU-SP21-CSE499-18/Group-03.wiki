@@ -17,6 +17,22 @@ So main point is:
 
 scheduler will help save time and stay organized as building your presence. It will also improve chances of following through on social media plans.
 
+# 3. **[Social Media Fact Sheet](https://www.pewresearch.org/internet/fact-sheet/social-media/)**
+
+This article is basically focused on social media types and how people use them.
+
+This article focused on:
+* Social media use over time
+* Who used social media.
+* Which Media content is most common
+* How often American people use using social media
+
+In 2005 only 5% American people used social media but now 72% us adults using social media. 
+
+84% 18-29 age people said that they use social media. 81% people aged 30-49 said that they used at least one social media. 73% 50-64 aged and 45% 65+ aged people said they use social media. 
+
+From them 64% people use Facebook. 61% man use Facebook and 77% women use Facebook. Here we can see that women use Facebook than man. From them 70% people use Facebook daily. 
+
 
 
 
