@@ -31,6 +31,8 @@
 <p> Combin's goal is to provide efficient Instagram marketing solutions. It doesn't have any mobile version. It only has a desktop version. The application has to be running in the background to post  on Instagram. It doesn't support any other platform and medias.</p>
 <h3> Buffer </h3>
 <p>Buffer is another social media management tool. It allows you to manage multiple accounts with pricing. Buffer let's us use facebook, twitter, Instagram and Linkedin to connect and schedule post. It uploads everything required to some cloud and then post when it's required to. Buffer has an analytic section as well which gives the user some insights about the posts. </p>
+<h3>Hootsuite </h3>
+<p> Hootsuite is another useful application for managing social media network channels. Often referred to as a social media management system or tool, it enables you to view multiple streams at once and monitor what customers  are  saying.  You can post updates, read responses, schedule messages, view  statistics,  and  much more. Many international brands—including Coca-Cola  and  Sony  Music—utilize this timesaving approach to social media marketing. With Hootsuite, you can post updates, review responses, and connect with your customer base on over thirty-five popular social networks, including Twitter, Facebook (includes Profiles, Events, Groups, and Fan Pages), LinkedIn (includes Profiles, Pages, and Groups), Google+, Foursquare, WordPress blogs and several other platforms via third party apps.</p>
 
 <h3> Different Scheduler app feature chart </h3>
 <table>
