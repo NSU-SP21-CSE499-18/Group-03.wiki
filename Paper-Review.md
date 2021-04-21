@@ -6,6 +6,8 @@ In the modern era the first difficulty is that many consumers are not willing to
 
 
 
+
+
 <table>
 <thead>
   <tr>
