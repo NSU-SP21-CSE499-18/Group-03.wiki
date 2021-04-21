@@ -4,6 +4,20 @@ This research paper basically focused on how free and paid versions of online pr
 In the modern era the first difficulty is that many consumers are not willing to pay for online content and so firms need to trade off advertising and subscription revenues. Second, demand for online content varies greatly over time and across customers, making it difficult to determine the profit-maximizing price.  Third, online content providers sign long-term contracts with consumers, preventing them from flexibly adjusting prices in response to changes in demand. This paper  propose that online content providers can respond to this challenge by counter-cyclically adjusting their offering of paid content.
 
 
+# 2. **[How to Create a Social Media Posting Schedule?](https://blogs.constantcontact.com/social-media-posting-schedule/)**  
+This paper main focus point is business company should not spend time posting in social media manually. They should post frequently and reach to audience as much as possible. depending on the audience they try to reach, there are lots of other great networks to choose from — including Twitter, Linkedin, Facebook, YouTube etc. 
+It’s hard to decide which one is better. So posting automatically in different social media will save time and reach vast amount of audience. 
+
+So main point is: 
+* Find the networks that are right for your business.
+* Learn the type of content that works well on each network.
+* Start with your most important social networks, and add others over time.
+* Find the tools you need to improve social media productivity.
+* Track your results and make adjustments when needed
+
+scheduler will help save time and stay organized as building your presence. It will also improve chances of following through on social media plans.
+
+
 
 
 
