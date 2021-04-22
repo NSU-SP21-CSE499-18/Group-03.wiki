@@ -42,6 +42,9 @@ With powerful social media engagement, monitoring, publishing, lead generation a
 
 Sendible's social media automation features help to simplify the process of driving interactions, growing a following and starting conversations on social media. The unified Priority Inbox is loved by brands and agencies alike, who are saving hours each day by consolidating the most important conversations from multiple sources into a single stream. With gorgeous social media reports that are designed to impress, you can deliver both meaningful and impressive-looking insights showcasing your progress on social media.
 </p>
+<h3>eclincher</h3>
+<p>eclincher platform is built for companies who are looking for an intuitive yet powerful solution to manage their brand reach, reputation and growth online. Popular features include: suggested content & free media assets, live inbox to interact across all channels / message types, post editing, scheduler & visual calendar, post boost, monitoring with live feeds, smart queues & auto posting, analytics & reports, team collaboration & workflows, mobile app. 
+</p>
 <h3> Sprout Social </h3>
 <p> Sprout Social offers powerful social customer service solutions for leading agencies and brands including Hyatt, Ogilvy, Leo Burnett, Evernote and Microsoft. Sprout enables brands to simplify social monitoring, listening, customer service, engagement and much more. Sprout supports Facebook, Twitter, Instagram, LinkedIn and Google+ & integrates with Bitly, Google Analytics, Zendesk, Feedly & UserVoice. </p>
 <h3> Different Scheduler app feature chart </h3>
