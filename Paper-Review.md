@@ -162,16 +162,5 @@ idea of making plans with you
 friends. The process of making 
 an event is good. </td>
   </tr>
-  <tr>
-    <td>Event-Based Mobile 
-Social Networks: Services, 
-Technologies, and Applications</td>
-    <td>AHMEDIN MOHAMMED AHMED, 
-TIE QIU, FENG XIA1, 
-BEHROUZ JEDARI, AND SAEID ABOLFAZLI</td>
-    <td>https://tinyurl.com/yamr3r5s</td>
-    <td>IEEE</td>
-    <td></td>
-  </tr>
 </tbody>
 </table>
