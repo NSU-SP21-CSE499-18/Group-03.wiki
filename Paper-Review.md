@@ -131,36 +131,5 @@ Zanab AlHayki</td>
 made for teachers to reach their student. 
 The architecture can be useful to us. </td>
   </tr>
-  <tr>
-    <td>Proposal of a Scheduling App 
-Utilizing Time-Perception-Reality 
-in Analog Clocks</td>
-    <td>Ziran Fan,
-Takayuki Fujimoto</td>
-    <td>https://tinyurl.com/3w2c6jjw</td>
-    <td>IEEE</td>
-    <td>This paper talks about scheduling 
-in general. But more importantly 
-the our perception of time when 
-we schedule.</td>
-  </tr>
-  <tr>
-    <td>Understanding Group Event 
-Scheduling via the OutWithFriendz 
-Mobile Application</td>
-    <td>Shuo  Zhang, 
-Khaled  Alanezi,
-Mike Gartrell,
-Richard Yeh Whei Han,
-Qin  Lv,
-Shivakant  Mishra
-</td>
-    <td>https://tinyurl.com/dv2pvves</td>
-    <td>ACM</td>
-    <td>The Outfriendz app explores the 
-idea of making plans with you 
-friends. The process of making 
-an event is good. </td>
-  </tr>
 </tbody>
 </table>
